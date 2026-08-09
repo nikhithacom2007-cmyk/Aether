@@ -1,0 +1,21 @@
+training:
+
+  epochs: 25
+
+  batch_size: 32
+
+  learning_rate: 0.001
+
+  optimizer: Adam
+
+  scheduler: CosineAnnealingLR
+
+  early_stopping: true
+
+  patience: 5
+
+  num_workers: 0
+
+  device: auto
+
+  save_best_only: true

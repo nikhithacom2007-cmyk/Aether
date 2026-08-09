@@ -1,0 +1,11 @@
+model:
+
+  name: efficientnet_b0
+
+  pretrained: true
+
+  num_classes: auto
+
+  image_size: 224
+
+  dropout: 0.3
