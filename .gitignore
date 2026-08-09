@@ -26,4 +26,4 @@ temp/
 .idea/
 
 # Jupyter
-.ipynb_checkpoints/
+.ipynb_checkpoints/venv/
